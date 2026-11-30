@@ -38,8 +38,8 @@ Reaper, Bitwig, GarageBand and friends pick it up as a MIDI input (named
 "Ezymacropad") as soon as it is plugged in.
 
 In the default keymap, hold the bottom-left key (MO(1)) and tap the second key
-of the top row to switch to the MIDI layer. The bottom-left key (TO(0)) goes
-back to the normal layer.
+of the second row to switch to the MIDI layer (layer 6). The bottom-left key
+(TO(0)) goes back to the normal layer.
 
 ```
 G#   A    A#   B
